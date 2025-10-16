@@ -1,0 +1,15 @@
+{
+  "name": "cotizador-vuelos-web",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "playwright": "^1.55.0",
+    "handlebars": "^4.7.8",
+    "nunjucks": "^3.2.4",
+    "sweetalert2": "^11.25.0"
+  }
+}

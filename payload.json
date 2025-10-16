@@ -1,0 +1,30 @@
+{
+  "resumen": "Vuelo de ida: 2025-11-14 - Aerolínea: COPA - Salida: 10:46 a.m. Llegada: 5:39 p.m. - Duración: 5 horas y 53 minutos (Escala de 1 h 42 min en Aeropuerto Internacional de Tocumen [PTY]) - Tipo: Con escala\nVuelo de regreso: 2025-11-20 - Aerolínea: COPA - Salida: 2:52 p.m. Llegada: 10:48 p.m. - Duración: 8 horas y 56 minutos (Escala de 4 h 47 min en Aeropuerto Internacional de Tocumen [PTY]) - Tipo: Con escala\nPrecio: COP 6,951,440",
+  "precio": "COP 6,951,440",
+  "ida": {
+    "fecha": "2025-11-14",
+    "aerolinea": "COPA",
+    "salida": "10:46 a.m.",
+    "llegada": "5:39 p.m.",
+    "duracion": "5 horas y 53 minutos",
+    "duracionEscala": "1 h 42 min",
+    "escalaIATA": "PTY",
+    "escalaCiudad": "Aeropuerto Internacional de Tocumen",
+    "tipo": "Con escala",
+    "origen": "MDE",
+    "destino": "PUJ"
+  },
+  "regreso": {
+    "fecha": "2025-11-20",
+    "aerolinea": "COPA",
+    "salida": "2:52 p.m.",
+    "llegada": "10:48 p.m.",
+    "duracion": "8 horas y 56 minutos",
+    "duracionEscala": "4 h 47 min",
+    "escalaIATA": "PTY",
+    "escalaCiudad": "Aeropuerto Internacional de Tocumen",
+    "tipo": "Con escala",
+    "origen": "PUJ",
+    "destino": "MDE"
+  }
+}
